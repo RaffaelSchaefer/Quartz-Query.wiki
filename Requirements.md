@@ -2,7 +2,7 @@
 ## Basic Info
 | **Description** | Info |
 | :--- | :--- |
-| **Project Name** | Quarz Query |
+| **Project Name** | Quartz Query |
 | **Client**| Klaus Schäfer |
 | **Project Leader** | Raffael Elias Schäfer |
 | **Date** | 11.11.2021 |
