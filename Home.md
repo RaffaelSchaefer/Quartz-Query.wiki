@@ -1,1 +1,1 @@
-Welcome to the Quarz # Query documentation
+# Welcome to the Quarz Query documentation
