@@ -1,1 +1,5 @@
 # Specifications Sheet
+Software Requirements Specification for Quartz Query <br>
+Prepared by Raffael Elias Schäfer
+## Purpose
+Quartz Query 1.0 will be a search engine wichs purpose will to search and identify Stones in my Father collection. The User Interface will be designed so that he cant find any thing in just seconds.
